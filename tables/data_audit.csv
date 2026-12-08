@@ -1,0 +1,9 @@
+﻿,dtype,missing,non_missing
+subject.ID,object,0,2028
+group,object,0,2028
+sex,int64,0,2028
+task,object,0,2028
+session.ID,int64,0,2028
+trial.ID,int64,0,2028
+solved,float64,612,1416
+time.to.solve,float64,612,1416

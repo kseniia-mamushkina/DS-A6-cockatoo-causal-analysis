@@ -1,0 +1,14 @@
+﻿,check,passed
+0,Identifiers are complete,True
+1,Trial keys are unique,True
+2,Group labels are valid,True
+3,Sex codes are valid,True
+4,Task labels are valid,True
+5,Group and sex are constant within each bird,True
+6,Session numbers are valid,True
+7,Trial numbers are integers from 1 to 12,True
+8,Recorded outcomes are binary,True
+9,Recorded times are within 0–300 seconds,True
+10,Outcome and time are missing together,True
+11,Missing outcomes occur only after recorded sequences,True
+12,"There are 13 birds, each represented in both tasks",True

@@ -1,0 +1,14 @@
+﻿,subject.ID,group,sex,task,criterion_observed,criterion_session,last_recorded_session,recorded_trials,stopping_rule_matches,A,Y
+0,dolittle,exp,0,cane,1,4,4,48,True,1,1
+1,figaro,exp,0,cane,1,6,6,72,True,1,1
+2,fini,exp,1,cane,1,4,4,48,True,1,1
+3,heidi,exp,1,cane,1,7,7,84,True,1,1
+4,kiwi,ctrl,0,cane,1,7,7,84,True,0,1
+5,konrad,ctrl,0,cane,1,9,9,108,True,0,1
+6,mayday,exp,1,cane,1,7,7,84,True,1,1
+7,moneypenny,ctrl,1,cane,0,,10,120,True,0,0
+8,muki,ctrl,0,cane,0,,10,120,True,0,0
+9,muppet,exp,0,cane,1,6,6,72,True,1,1
+10,olympia,ctrl,1,cane,0,,10,120,True,0,0
+11,pipin,exp,0,cane,1,5,5,60,True,1,1
+12,zozo,ctrl,0,cane,1,8,8,96,True,0,1
